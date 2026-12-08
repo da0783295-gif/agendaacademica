@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda Académica - Actividades</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <div class="aplicacion">
+    <aside class="barra-lateral">
+      <a class="logo" href="inicio.html"><span>AA</span><strong>Agenda Académica</strong></a>
+      <nav class="navegacion">
+        <a href="inicio.html">⌂ <span>Inicio</span></a>
+        <a href="materias.html">▤ <span>Materias</span></a>
+        <a class="activo" href="actividades.html">✓ <span>Actividades</span></a>
+        <a href="recordatorios.html">◷ <span>Recordatorios</span></a>
+      </nav>
+      <button id="btnSalir" class="boton salir">Cerrar sesión</button>
+    </aside>
+
+    <main class="contenido-principal">
+      <header class="encabezado"><div><p class="etiqueta">SEGUIMIENTO ACADÉMICO</p><h1>Mis actividades</h1><p class="subtitulo">Registra entregas, tareas y proyectos.</p></div></header>
+
+      <section class="tarjeta formulario-tarjeta">
+        <h2>Agregar actividad</h2>
+        <div class="form-grid">
+          <div class="ancho-completo"><label for="nombreActividad">Nombre de la actividad</label><input type="text" id="nombreActividad" placeholder="Ej. Proyecto de programación" maxlength="150"></div>
+          <div class="ancho-completo"><label for="descripcionActividad">Descripción</label><textarea id="descripcionActividad" rows="3" placeholder="Detalles (opcional)"></textarea></div>
+          <div><label for="materiaActividad">Materia</label><select id="materiaActividad"><option value="">Selecciona una materia</option></select></div>
+          <div><label for="fechaActividad">Fecha de entrega</label><input type="date" id="fechaActividad"></div>
+          <div><label for="horaActividad">Hora de entrega</label><input type="time" id="horaActividad"></div>
+          <div><label for="prioridadActividad">Prioridad</label><select id="prioridadActividad"><option>Normal</option><option>Alta</option><option>Baja</option></select></div>
+        </div>
+        <button id="btnAgregar" class="boton principal">Agregar actividad</button>
+        <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="tarjeta listado-tarjeta">
+        <div class="titulo-bloque"><h2>Actividades registradas</h2><span class="contador" id="contadorActividades">0</span></div>
+        <div id="listaActividades" class="lista-registros"></div>
+      </section>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../js/datos.js"></script>
+  <script src="../js/actividades.js"></script>
+</body>
+</html>

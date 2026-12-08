@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda Académica - Materias</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <div class="aplicacion">
+    <aside class="barra-lateral">
+      <a class="logo" href="inicio.html"><span>AA</span><strong>Agenda Académica</strong></a>
+      <nav class="navegacion">
+        <a href="inicio.html">⌂ <span>Inicio</span></a>
+        <a class="activo" href="materias.html">▤ <span>Materias</span></a>
+        <a href="actividades.html">✓ <span>Actividades</span></a>
+        <a href="recordatorios.html">◷ <span>Recordatorios</span></a>
+      </nav>
+      <button id="btnSalir" class="boton salir">Cerrar sesión</button>
+    </aside>
+
+    <main class="contenido-principal">
+      <header class="encabezado"><div><p class="etiqueta">ORGANIZACIÓN</p><h1>Mis materias</h1><p class="subtitulo">Administra las asignaturas de tu carrera.</p></div></header>
+
+      <section class="tarjeta formulario-tarjeta">
+        <h2>Agregar materia</h2>
+        <div class="form-grid">
+          <div><label for="nombreMateria">Materia</label><select id="nombreMateria"><option value="">Selecciona una materia</option></select></div>
+          <div><label for="docenteMateria">Docente</label><input type="text" id="docenteMateria" placeholder="Nombre del docente"></div>
+        </div>
+        <button id="btnAgregar" class="boton principal">Agregar materia</button>
+        <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="tarjeta listado-tarjeta">
+        <div class="titulo-bloque"><h2>Materias registradas</h2><span class="contador" id="contadorMaterias">0</span></div>
+        <div id="listaMaterias" class="lista-registros"></div>
+      </section>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../js/datos.js"></script>
+  <script src="../js/materias.js"></script>
+</body>
+</html>

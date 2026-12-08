@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --azul: #174ea6;
+  --azul-oscuro: #10366f;
+  --azul-claro: #eaf2ff;
+  --fondo: #f4f7fc;
+  --texto: #17243a;
+  --gris: #66758b;
+  --borde: #e2e8f0;
+  --blanco: #ffffff;
+  --rojo: #c0392b;
+  --sombra: 0 12px 35px rgba(23, 54, 96, .07);
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; background: var(--fondo); color: var(--texto); }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+.fondo-login { min-height: 100vh; display: grid; place-items: center; padding: 24px; background: linear-gradient(135deg, #10366f, #2876c7); }
+.tarjetaLogin { width: min(100%, 430px); padding: 38px; border-radius: 22px; background: var(--blanco); box-shadow: 0 24px 70px rgba(0,0,0,.2); }
+.marca, .logo span { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; background: var(--azul-claro); color: var(--azul); font-weight: 800; }
+.tarjetaLogin h1 { margin: 18px 0 6px; font-size: 27px; }
+.subtitulo { color: var(--gris); line-height: 1.6; margin-top: 6px; }
+.tarjetaLogin label, label { display: block; margin: 16px 0 7px; color: #34445b; font-size: 13px; font-weight: 700; }
+input, select, textarea { width: 100%; padding: 12px 14px; border: 1px solid #d8e0eb; border-radius: 10px; outline: none; background: white; color: var(--texto); }
+input:focus, select:focus, textarea:focus { border-color: #4385d6; box-shadow: 0 0 0 3px rgba(67,133,214,.13); }
+textarea { resize: vertical; }
+.boton { border: 0; border-radius: 10px; padding: 12px 17px; font-weight: 700; transition: .15s ease; }
+.boton:disabled { opacity: .6; cursor: wait; }
+.principal { background: var(--azul); color: white; }
+.principal:hover { background: var(--azul-oscuro); }
+.secundario { background: var(--azul-claro); color: var(--azul); }
+.texto { background: transparent; color: var(--azul); }
+.tarjetaLogin .boton { width: 100%; margin-top: 13px; }
+.mensaje { min-height: 20px; margin: 12px 0 0; color: var(--rojo); font-size: 13px; line-height: 1.5; }
+.mensaje.exito { color: #18794e; }
+.oculto { display: none !important; }
+.aplicacion { min-height: 100vh; }
+.barra-lateral { position: fixed; inset: 0 auto 0 0; width: 245px; display: flex; flex-direction: column; padding: 25px 17px; background: #102f5e; color: white; }
+.logo { display: flex; align-items: center; gap: 11px; padding: 4px 8px 30px; font-size: 15px; }
+.logo span { width: 39px; height: 39px; color: white; background: #2868b7; border-radius: 12px; }
+.navegacion { display: grid; gap: 8px; }
+.navegacion a { display: flex; align-items: center; gap: 13px; padding: 13px 14px; border-radius: 10px; color: #d4e2f5; font-weight: 600; }
+.navegacion a:hover, .navegacion a.activo { color: white; background: #214d85; }
+.salir { margin-top: auto; color: white; background: rgba(255,255,255,.12); }
+.contenido-principal { max-width: 1250px; margin-left: 245px; padding: 42px clamp(22px, 5vw, 66px); }
+.encabezado { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+.encabezado h1 { margin: 4px 0; font-size: clamp(27px, 3vw, 35px); }
+.etiqueta { margin: 0; color: #6481a8; font-size: 10px; font-weight: 800; letter-spacing: 1.5px; }
+.estadisticas { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; margin-bottom: 22px; }
+.tarjeta { background: white; border: 1px solid var(--borde); border-radius: 16px; box-shadow: var(--sombra); }
+.estadistica { position: relative; padding: 23px; }
+.estadistica p { margin: 12px 0 5px; color: var(--gris); font-size: 14px; }
+.estadistica strong { font-size: 32px; }
+.icono { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; color: var(--azul); background: var(--azul-claro); font-weight: 800; }
+.bloque-grafica, .formulario-tarjeta, .listado-tarjeta { padding: 25px; margin-bottom: 20px; }
+.titulo-bloque { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px; }
+.titulo-bloque h2, .formulario-tarjeta h2, .listado-tarjeta h2 { margin: 0; font-size: 19px; }
+.grafica { position: relative; min-height: 260px; }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 18px; margin-bottom: 18px; }
+.ancho-completo { grid-column: 1 / -1; }
+.formulario-tarjeta > .boton { margin-top: 18px; }
+.contador { display: inline-grid; place-items: center; min-width: 30px; height: 30px; padding: 0 8px; border-radius: 20px; background: var(--azul-claro); color: var(--azul); font-weight: 800; font-size: 13px; }
+.lista-registros { display: grid; gap: 10px; }
+.item { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 14px 15px; border: 1px solid var(--borde); border-radius: 11px; background: #fff; }
+.item > span { line-height: 1.5; overflow-wrap: anywhere; }
+.acciones { display: flex; flex-wrap: wrap; gap: 8px; }
+.acciones button { border: 0; border-radius: 8px; padding: 8px 11px; background: var(--azul-claro); color: var(--azul); font-weight: 700; font-size: 12px; }
+.acciones button.eliminar { color: var(--rojo); background: #fff0ef; }
+.vacio { padding: 22px; text-align: center; color: var(--gris); border: 1px dashed #cbd5e1; border-radius: 10px; }
+@media (max-width: 800px) {
+  .barra-lateral { position: static; width: 100%; padding: 14px; }
+  .logo { padding: 0 4px 12px; }
+  .navegacion { grid-template-columns: repeat(4, minmax(0,1fr)); gap: 4px; }
+  .navegacion a { justify-content: center; padding: 11px 5px; font-size: 18px; }
+  .navegacion a span { display: none; }
+  .salir { margin-top: 12px; }
+  .contenido-principal { margin-left: 0; padding: 25px 16px; }
+}
+@media (max-width: 560px) {
+  .tarjetaLogin { padding: 27px 22px; }
+  .estadisticas { grid-template-columns: 1fr; gap: 12px; }
+  .estadistica { padding: 17px; }
+  .form-grid { grid-template-columns: 1fr; }
+  .ancho-completo { grid-column: auto; }
+  .bloque-grafica, .formulario-tarjeta, .listado-tarjeta { padding: 18px; }
+  .item { align-items: flex-start; flex-direction: column; }
+}

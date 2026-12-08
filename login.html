@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda Académica - Iniciar sesión</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body class="fondo-login">
+  <main class="tarjetaLogin">
+    <div class="marca">AA</div>
+    <h1>Agenda Académica</h1>
+    <p class="subtitulo">Organiza tu vida universitaria</p>
+
+    <form id="formLogin">
+      <label for="correo">Correo electrónico</label>
+      <input type="email" id="correo" placeholder="Correo institucional" autocomplete="email" required>
+
+      <label for="contrasena">Contraseña</label>
+      <input type="password" id="contrasena" placeholder="Mínimo 6 caracteres" autocomplete="current-password" minlength="6" required>
+
+      <div id="datosRegistro" class="bloque-registro oculto">
+        <label for="matricula">Matrícula</label>
+        <input type="text" id="matricula" placeholder="Tu matrícula" autocomplete="off">
+        <label for="carrera">Carrera</label>
+        <select id="carrera">
+          <option value="">Selecciona tu carrera</option>
+        </select>
+      </div>
+
+      <button type="submit" id="btnIngresar" class="boton principal">Iniciar sesión</button>
+      <button type="button" id="btnMostrarRegistro" class="boton secundario">Crear cuenta</button>
+      <button type="button" id="btnCancelarRegistro" class="boton texto oculto">Volver a iniciar sesión</button>
+      <p id="mensajeLogin" class="mensaje" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../js/datos.js"></script>
+  <script src="../js/login.js"></script>
+</body>
+</html>

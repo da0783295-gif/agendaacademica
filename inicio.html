@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda Académica - Inicio</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <div class="aplicacion">
+    <aside class="barra-lateral">
+      <a class="logo" href="inicio.html"><span>AA</span><strong>Agenda Académica</strong></a>
+      <nav class="navegacion">
+        <a class="activo" href="inicio.html">⌂ <span>Inicio</span></a>
+        <a href="materias.html">▤ <span>Materias</span></a>
+        <a href="actividades.html">✓ <span>Actividades</span></a>
+        <a href="recordatorios.html">◷ <span>Recordatorios</span></a>
+      </nav>
+      <button id="btnSalir" class="boton salir">Cerrar sesión</button>
+    </aside>
+
+    <main class="contenido-principal">
+      <header class="encabezado">
+        <div><p class="etiqueta">RESUMEN GENERAL</p><h1>Panel principal</h1><p class="subtitulo">Organiza y consulta tu actividad académica.</p></div>
+      </header>
+
+      <section class="estadisticas">
+        <article class="tarjeta estadistica"><span class="icono">▤</span><p>Materias</p><strong id="totalMaterias">0</strong></article>
+        <article class="tarjeta estadistica"><span class="icono">✓</span><p>Actividades</p><strong id="totalActividades">0</strong></article>
+        <article class="tarjeta estadistica"><span class="icono">◷</span><p>Recordatorios</p><strong id="totalRecordatorios">0</strong></article>
+      </section>
+
+      <section class="tarjeta bloque-grafica">
+        <div class="titulo-bloque"><div><p class="etiqueta">TU ORGANIZACIÓN</p><h2>Resumen de registros</h2></div></div>
+        <div class="grafica"><canvas id="grafica" aria-label="Gráfica de registros" role="img"></canvas></div>
+        <p id="mensajeInicio" class="mensaje" role="status"></p>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../js/datos.js"></script>
+  <script src="../js/inicio.js"></script>
+</body>
+</html>
