@@ -1,43 +1,72 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Agenda Académica - Recordatorios</title>
-  <link rel="stylesheet" href="../css/estilos.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Académica - Recordatorios</title>
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-  <div class="aplicacion">
-    <aside class="barra-lateral">
-      <a class="logo" href="inicio.html"><span>AA</span><strong>Agenda Académica</strong></a>
-      <nav class="navegacion">
-        <a href="inicio.html">⌂ <span>Inicio</span></a>
-        <a href="materias.html">▤ <span>Materias</span></a>
-        <a href="actividades.html">✓ <span>Actividades</span></a>
-        <a class="activo" href="recordatorios.html">◷ <span>Recordatorios</span></a>
-      </nav>
-      <button id="btnSalir" class="boton salir">Cerrar sesión</button>
-    </aside>
 
-    <main class="contenido-principal">
-      <header class="encabezado"><div><p class="etiqueta">PENDIENTES IMPORTANTES</p><h1>Mis recordatorios</h1><p class="subtitulo">Guarda notas que quieras tener presentes.</p></div></header>
+    <div class="aplicacion">
 
-      <section class="tarjeta formulario-tarjeta">
-        <h2>Nuevo recordatorio</h2>
-        <label for="nombreRecordatorio">¿Qué necesitas recordar?</label>
-        <input type="text" id="nombreRecordatorio" placeholder="Escribe un recordatorio" maxlength="250">
-        <button id="btnAgregar" class="boton principal">Agregar recordatorio</button>
-        <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
-      </section>
+        <aside class="barra-lateral">
+            <a class="logo" href="inicio.html">
+                <span>AA</span>
+                <strong>Agenda Académica</strong>
+            </a>
 
-      <section class="tarjeta listado-tarjeta">
-        <div class="titulo-bloque"><h2>Recordatorios guardados</h2><span class="contador" id="contadorRecordatorios">0</span></div>
-        <div id="listaRecordatorios" class="lista-registros"></div>
-      </section>
-    </main>
-  </div>
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="../js/datos.js"></script>
-  <script src="../js/recordatorios.js"></script>
+            <nav class="navegacion">
+                <a href="inicio.html">⌂ <span>Inicio</span></a>
+                <a href="materias.html">▤ <span>Materias</span></a>
+                <a href="actividades.html">✓ <span>Actividades</span></a>
+                <a class="activo" href="recordatorios.html">◷ <span>Recordatorios</span></a>
+            </nav>
+
+            <button id="btnSalir" class="boton salir">Cerrar sesión</button>
+        </aside>
+
+        <main class="contenido-principal">
+
+            <header class="encabezado">
+                <div>
+                    <p class="etiqueta">PENDIENTES IMPORTANTES</p>
+                    <h1>Mis recordatorios</h1>
+                    <p class="subtitulo">Guarda notas que quieras tener presentes.</p>
+                </div>
+            </header>
+
+            <section class="tarjeta formulario-tarjeta">
+
+                <h2>Nuevo recordatorio</h2>
+
+                <label for="nombreRecordatorio">¿Qué necesitas recordar?</label>
+                <input type="text" id="nombreRecordatorio" placeholder="Escribe un recordatorio" maxlength="250">
+
+                <button id="btnAgregar" class="boton principal">Agregar recordatorio</button>
+
+                <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+
+            </section>
+
+            <section class="tarjeta listado-tarjeta">
+
+                <div class="titulo-bloque">
+                    <h2>Recordatorios guardados</h2>
+                    <span class="contador" id="contadorRecordatorios">0</span>
+                </div>
+
+                <div id="listaRecordatorios" class="lista-registros"></div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="datos.js"></script>
+    <script src="recordatorios.js"></script>
+
 </body>
 </html>
